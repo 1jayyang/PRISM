@@ -1,4 +1,4 @@
-# PRISM (AAAI 2027)
+# PRISM (Accepted at AAAI 2027)
 
 Official implementation of "Are Textual Priors
 Discriminative Enough for Text-Guided
